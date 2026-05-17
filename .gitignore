@@ -1,0 +1,9 @@
+*.o
+bench
+bench_real
+bench_only
+*.s.tmp
+core
+core.*
+perf.data
+perf.data.old
